@@ -113,3 +113,6 @@ No te preocupes. Si tienes mala señal o te quedas sin datos momentáneamente, l
 * **Empoderamiento jurídico:** Reducir la dependencia de terceros o intermediarios informales para que los adultos mayores conozcan y ejerzan sus derechos con seguridad.
 * **Ahorro de tiempo y recursos:** Evitar traslados largos o innecesarios mediante la georreferenciación exacta de dependencias y abogados por zona.
 * **Atención oportuna y digna:** Acercar servicios legales confiables a poblaciones históricamente desatendidas, como adultos mayores migrantes y habitantes de comunidades rurales o periféricas.
+
+
+https://drive.google.com/file/d/1AFzSsO38D1ask4cyWZw5zBpo4T03udjZ/view?usp=sharing 
